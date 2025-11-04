@@ -1,0 +1,11 @@
+nodeId:ID,name,congestion,:LABEL
+0,路口0,0.3,Intersection
+1,路口1,0.5,Intersection
+2,路口2,0.2,Intersection
+3,路口3,0.7,Intersection
+4,路口4,0.4,Intersection
+5,路口5,0.6,Intersection
+6,路口6,0.1,Intersection
+7,路口7,0.8,Intersection
+8,路口8,0.3,Intersection
+9,路口9,0.5,Intersection
